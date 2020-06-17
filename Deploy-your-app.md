@@ -86,8 +86,6 @@ some explanation with the code: at ENTER_THE_FILES_NEEDED_FOR_YOUR_APP_TO_RUN yo
 ```console
 scp NAME_OF_YOUR_MAP.tar.gz root@ IPADRESS_OF_YOUR_SERVER:~
 ```
-
-💡 note: If you are using sessions you will need to manually add the thing in your .env to the .env in the server. To do so, follow this [toturial](https://www.digitalocean.com/community/tutorials/how-to-read-and-set-environmental-and-shell-variables-on-a-linux-vps)
 16. Now go back to where the server is still running and type in: 
 ```console
 ls
@@ -107,8 +105,10 @@ cd NEW_MAP_NAME
 npm start
 ```
 20. To go to your site enter the following in your browser:
+```
 IPADRESS_OF_YOUR_SERVER:port
-
+```
+💡 note: If you are using sessions you will need to manually add the thing in your .env to the .env in the server. To do so, follow this [toturial](https://www.digitalocean.com/community/tutorials/how-to-read-and-set-environmental-and-shell-variables-on-a-linux-vps)
 
 ### Sources
 - Cloud Application Platform | Heroku. (2020, 18 juni). Geraadpleegd op 17 juni 2020, van https://www.heroku.com
@@ -119,6 +119,6 @@ IPADRESS_OF_YOUR_SERVER:port
 - So You Want to Deploy Your Web App - a Goal Oriented Introduction. (2017, 13 juli). Geraadpleegd op 17 juni 2020, van https://vsupalov.com/deployment-intro/
 - Meade, C. (2020, 19 februari). 4 Easy Ways to Deploy Your Website or App. Geraadpleegd op 17 juni 2020, van https://www.shopify.com/partners/blog/deploy-website
 - DigitalOcean vs Heroku | Which is better? (2020, 15 juni). Geraadpleegd op 17 juni 2020, van https://blog.back4app.com/digitalocean-vs-heroku/
-- Juriy Bura. (2017, 15 maart). Deploying Node: DigitalOcean Setup. Geraadpleegd op 17 juni 2020, van https://www.youtube.com/watch?v=1OU5ngq-WyM&list=PLQlWzK5tU-gDyxC1JTpyC2avvJlt3hrIh&index=1
-- Juriy Bura. (2017b, 15 maart). Installing Node.js, PM2 and Yarn on CentOS. Geraadpleegd op 17 juni 2020, van https://www.youtube.com/watch?v=XCgCjasqEFo&list=PLQlWzK5tU-gDyxC1JTpyC2avvJlt3hrIh&index=2
-- Juriy Bura. (2017b, 15 maart). Deploying Node.js App With PM2. Geraadpleegd op 17 juni 2020, van https://www.youtube.com/watch?v=RF6Dzwwpduo&list=PLQlWzK5tU-gDyxC1JTpyC2avvJlt3hrIh&index=4
+- Juriy Bura. (2017, 15 maart). Deploying Node: DigitalOcean Setup. Geraadpleegd op 15 juni 2020, van https://www.youtube.com/watch?v=1OU5ngq-WyM&list=PLQlWzK5tU-gDyxC1JTpyC2avvJlt3hrIh&index=1
+- Juriy Bura. (2017, 15 maart). Installing Node.js, PM2 and Yarn on CentOS. Geraadpleegd op 14 juni 2020, van https://www.youtube.com/watch?v=XCgCjasqEFo&list=PLQlWzK5tU-gDyxC1JTpyC2avvJlt3hrIh&index=2
+- Juriy Bura. (2017, 15 maart). Deploying Node.js App With PM2. Geraadpleegd op 17 juni 2020, van https://www.youtube.com/watch?v=RF6Dzwwpduo&list=PLQlWzK5tU-gDyxC1JTpyC2avvJlt3hrIh&index=4
