@@ -69,21 +69,56 @@ yum -y update
 ```console
 curl -sL https://rpm.nodesource.com/setup_14.x | bash -
 ```
+12. After this is installed, enter the following:
+```console
+yum install -y nodejs
+```
+13. Now that we have installes node & npm. Run the following command:
+```console
+npm install -g pm2 http-server
+```
+14. Now open a new window in your Terminal and go to the map where your stored your app in. Once your are there type the following command to download the files and put them in a zip:
+```console
+tar czf NAME_OF_YOUR_MAP.tar.gz ENTER_THE_FILES_NEEDED_FOR_YOUR_APP_TO_RUN
+```
+some explanation with the code: at ENTER_THE_FILES_NEEDED_FOR_YOUR_APP_TO_RUN you will need to enter file names of the files you need: for example: index.js package.json views/
+15. Now you will need to copy this file to your server. To do so, enter the following:
+```console
+scp NAME_OF_YOUR_MAP.tar.gz root@ IPADRESS_OF_YOUR_SERVER:~
+```
 
-
-
-
-
-
-
+💡 note: If you are using sessions you will need to manually add the thing in your .env to the .env in the server. To do so, follow this [toturial](https://www.digitalocean.com/community/tutorials/how-to-read-and-set-environmental-and-shell-variables-on-a-linux-vps)
+16. Now go back to where the server is still running and type in: 
+```console
+ls
+```
+to see if your files were converted succesfully
+17. Now we should make a map and in there extract the files using this code:
+```console
+mkdir NEW_MAP_NAME
+tar xf NAME_OF_YOUR_MAP.tar.gz -C NEW_MAP_NAME
+```
+18. Now go to that folder using this code;
+```console
+cd NEW_MAP_NAME
+```
+19. Now you can start your server!!!! Enter the following code inside the NEW_MAP_NAME where all your files are sitting:
+```console
+npm start
+```
+20. To go to your site enter the following in your browser:
+IPADRESS_OF_YOUR_SERVER:port
 
 
 ### Sources
-- https://www.heroku.com
-- https://digitalocean.com
-- https://techterms.com/definition/localhost
-- https://cloud.google.com/appengine/docs/flexible/go/testing-and-deploying-your-app
-- https://pages.github.com
-- https://vsupalov.com/deployment-intro/
-- https://www.shopify.com/partners/blog/deploy-website
-- https://blog.back4app.com/digitalocean-vs-heroku/
+- Cloud Application Platform | Heroku. (2020, 18 juni). Geraadpleegd op 17 juni 2020, van https://www.heroku.com
+- DigitalOcean – The developer cloud. (z.d.). Geraadpleegd op 17 juni 2020, van https://www.digitalocean.com/
+- Localhost Definition. (z.d.). Geraadpleegd op 17 juni 2020, van https://techterms.com/definition/localhost
+- Testing and Deploying your Application. (z.d.). Geraadpleegd op 17 juni 2020, van https://cloud.google.com/appengine/docs/flexible/go/testing-and-deploying-your-app
+- Github Pages. (2007 oktober). Geraadpleegd op 17 juni 2020, van https://pages.github.com
+- So You Want to Deploy Your Web App - a Goal Oriented Introduction. (2017, 13 juli). Geraadpleegd op 17 juni 2020, van https://vsupalov.com/deployment-intro/
+- Meade, C. (2020, 19 februari). 4 Easy Ways to Deploy Your Website or App. Geraadpleegd op 17 juni 2020, van https://www.shopify.com/partners/blog/deploy-website
+- DigitalOcean vs Heroku | Which is better? (2020, 15 juni). Geraadpleegd op 17 juni 2020, van https://blog.back4app.com/digitalocean-vs-heroku/
+- Juriy Bura. (2017, 15 maart). Deploying Node: DigitalOcean Setup. Geraadpleegd op 17 juni 2020, van https://www.youtube.com/watch?v=1OU5ngq-WyM&list=PLQlWzK5tU-gDyxC1JTpyC2avvJlt3hrIh&index=1
+- Juriy Bura. (2017b, 15 maart). Installing Node.js, PM2 and Yarn on CentOS. Geraadpleegd op 17 juni 2020, van https://www.youtube.com/watch?v=XCgCjasqEFo&list=PLQlWzK5tU-gDyxC1JTpyC2avvJlt3hrIh&index=2
+- Juriy Bura. (2017b, 15 maart). Deploying Node.js App With PM2. Geraadpleegd op 17 juni 2020, van https://www.youtube.com/watch?v=RF6Dzwwpduo&list=PLQlWzK5tU-gDyxC1JTpyC2avvJlt3hrIh&index=4
