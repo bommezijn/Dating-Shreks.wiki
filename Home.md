@@ -4,4 +4,4 @@ The team(2) consists of:
 
 - [Nathan Bommezijn](github.com/dewarian)
 - [Romy Wiedijk](https://github.com/uxtothemax)
-- [Parvin de Jong Bungenberg](https://github.com/ParvinBDJ)
+- [Parvin Bungenberg de Jong ](https://github.com/ParvinBDJ)
