@@ -1,8 +1,3 @@
-# Topics
-
-Topics that we, as Team-Shreks, will research, document, and incorporate in this project.
-
-
 ## Deploy Your App
 Let's talk about deploying. Deploying is basically the last step in your coding process. First, you start with coding. Here there will be a lot of errors that you can test with your localhost. Your localhost is a 
 place where you can test your app to see if it will work in the 'real world'. The 'real world' is accessed through deploying your app, which means: putting it on the internet for everyone to see. In this topic, I will go through several ways you can deploy your app, which is the best & how to do it.
@@ -17,7 +12,7 @@ If you are using back-end, like me, then you should look for other alternatives 
 
 ![49aa0a09-06d2-4bba-ad20-4bcbe56ac507_logo](https://user-images.githubusercontent.com/55492595/84916029-d6f66180-b0bd-11ea-8c7b-2b887b031a4b.png)
 
-Digital Ocean is a developer cloud where some hardcore 
+Digital Ocean is a developer cloud where somewhere hardcore 
 
 
 
@@ -32,13 +27,3 @@ Digital Ocean is a developer cloud where some hardcore
 - https://vsupalov.com/deployment-intro/
 - https://www.shopify.com/partners/blog/deploy-website
 
-
-## Topic 2
-
-## Topic 3
-
-## Topic 4
-
-## Topic 5
-
-## Topic 6
