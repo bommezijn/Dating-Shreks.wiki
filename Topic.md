@@ -37,7 +37,24 @@ Helmet consists of 11 different modules and 7 of them are included by default.
 
 ### dnsPrefetchControl
 
+When visiting a URL, the browser resolves the domain to the IP address. This process is called DNS. Browsers are able to prefetch an IP address in the background before the user clicks on a link, which improves performance. The downside is it can appear as if a user is visiting something they aren't visiting, thus violating the privacy of the user.
+
+Browsers prefetch DNS by default and is disabled using this module:
+
+`app.use(helmet.dnsPrefetchControl())`
+
 ### frameguard
+
+Frameguard can prevent clickjacking attacks. These are attacks that trick the user into clicking something they don't want to click by putting invisible iframes over the actual content. For example:
+
+
+![Helmet: Frameguard example](https://helmetjs.github.io/docs/frameguard/frameguard-malicious-shown.png)
+
+_You want to see cute puppies, but accidentaly click on the invisible facepamphlet button._
+
+Prevent anyone from putting a page in an iframe with the following code:
+
+`app.use(frameguard({ action: 'deny' }))`
 
 ### hidePoweredBy
 
@@ -58,9 +75,10 @@ The `Content-Security-Policy` can protect your website against malicious injecti
 
 ### expectCt
 
-The `Expect-CT` HTTP header tells browsers to expect Certificate Transparancy.
+The `Expect-CT` HTTP header tells browsers to expect Certificate Transparancy. Certificate Transparancy is a project by Google which fixes a few flaws in the SSL certificate system (the main cryptographic system for HTTPS connections). It is useful for websites where a user fills in personal data, like our dating app.
 
 #### Certificate Transparancy
+
 
 
 ### permittedCrossDomainPolicies
@@ -82,3 +100,9 @@ Svelte Master. (2019, October 12). Sapper - Add security with Helmet! [Video fil
 Docs - Helmet. (n.d.). Retrieved June 15, 2020, from https://helmetjs.github.io/docs/
 
 user2683. (2011, September 20). “Referer” or “referrer.” Retrieved June 16, 2020, from https://english.stackexchange.com/questions/42630/referer-or-referrer
+
+X-DNS-Prefetch-Control. (2019, October 16). Retrieved June 17, 2020, from https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-DNS-Prefetch-Control
+
+PowerCert Animated Videos. (2018, December 13). SSL, TLS, HTTP, HTTPS Explained [Video file]. In YouTube. Retrieved from https://www.youtube.com/watch?v=hExRDVZHhig
+
+X-DNS-Prefetch-Control. (2019b, October 16). Retrieved June 17, 2020, from https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-DNS-Prefetch-Control
