@@ -2,7 +2,7 @@ _This topic was worked on by uxtothemax._
 
 ## What is Helmet?
 
-Helmet is a collection of 11 middleware functions that set security-related HTTP response headers. With this module you can set up security measures for your website.
+Helmet is a collection of 11 middleware functions that set security-related HTTP response headers. With this module you can set up security measures for your website. I will walk you through all these functions and explain which ones I will use for our project.
 
 ## Installing
 
