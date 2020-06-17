@@ -1,4 +1,4 @@
-_This topic was worked on by uxtothemax_
+_This topic was worked on by uxtothemax._
 
 ## What is Helmet?
 
