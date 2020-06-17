@@ -1,6 +1,6 @@
 [✏️ Topic 1](Topics#topic-1)  
-[🖋 Topic 2](Topic#topic-2)  
+[:closed_lock_with_key: Helmet](Topic#helmet)  
 [✒️ Topic 3](Topics#topic-3)  
 [🧻 Topic 4](Topics#topic-4)  
 [☣️ Topic 5](Topics#topic-5)  
-[🦠 Topic 6](Topics#topic-6)  
+[🦠 Topic 6](Topics#topic-6)
