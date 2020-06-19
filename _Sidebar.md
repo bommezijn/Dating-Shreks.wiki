@@ -21,7 +21,7 @@
 ## Topics
 
 [:bomb: Deploying App](Deploy-your-app)  
-[:closed_lock_with_key: Helmet](Helmet)  
+[:closed_lock_with_key: Helmet HTTP headers](Helmet)  
 [:arrows_counterclockwise: Database Connection](Database-Connection)  
 [🧻 Create Modularity ](Create-Modularity)  
 [☣️ MVC Model](MVC-Model)
