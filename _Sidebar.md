@@ -5,8 +5,9 @@
 [🎨 Wireframes](Wireframes):x:
 
 ## Features
+(see https://github.com/StanBankras/amatch/wiki/Register-and-Login)  
 
-[:rocket: Creating an account](Creating-an-account):x: (see https://github.com/StanBankras/amatch/wiki/Register-and-Login)  
+[:rocket: Creating an account](Creating-an-account):x:  
 [:clapper: Selecting a movie](Selecting-a-movie):x:  
 [⚔️ Selecting an adventure](Selecting-an-adventure):heavy_check_mark:  
 [:movie_camera: Overview of your movies](Overview-of-your-movies):x:  
