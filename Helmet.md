@@ -10,7 +10,7 @@ To use Helmet, you'll need to install the module with the following code:
 
 `$ npm install --save helmet`
 
-You can also install individual modules without installing Helmet, see [Helmet JS Docs](https://helmetjs.github.io/docs/) for the needed lines of code.
+You can also install individual modules without installing Helmet. See [Helmet JS Docs](https://helmetjs.github.io/docs/) for the needed lines of code.
 
 ## Using in code
 
@@ -111,7 +111,7 @@ The `X-XSS-Protection` header protects you from a certain kind of Cross-site scr
 
 ## Extra modules
 
-The 4 remaining modules are not included by default, but you can still use these, see [Helmet JS Docs](https://helmetjs.github.io/docs/) for the needed code. 
+The 4 remaining modules are not included by default, but you can still use these. See [Helmet JS Docs](https://helmetjs.github.io/docs/) for the needed code. 
 
 _Non-default functions are not implemented in our app, unless stated otherwise._
 
