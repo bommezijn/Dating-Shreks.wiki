@@ -1,3 +1,5 @@
+_This topic was worked on by Parvin._
+
 # Deploy Your App
 Let's talk about deploying. Deploying is basically the last step in your coding process. First, you start with coding. Here there will be a lot of errors that you can test with your localhost. Your localhost is a 
 place where you can test your app to see if it will work in the 'real world'. The 'real world' is accessed through deploying your app, which means: putting it on the internet for everyone to see. In this topic, I will go through several ways you can deploy your app, which I chose & how to deploy it.
