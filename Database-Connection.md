@@ -52,13 +52,13 @@ const getMovie = async (url) => {
           // If there was to be an error it will console log that.
         };
 ```
-4. Now the data comes from OMDB goodjob. If it works. it looks like this:
+4. Now the data comes from OMDB goodjob. If it works. it looks like this (at the end you see the data from OMDB):
 ![topic-min](https://user-images.githubusercontent.com/55492595/85164943-5b371900-b265-11ea-897d-3c85169c5f18.gif)
 ## Sources 
-- https://www.youtube.com/watch?v=U0btOGPwrIY&t=244s
-- https://www.youtube.com/watch?v=4q9CNtwdawA&t=486s
-- https://developers.google.com/web/tools/puppeteer
-- http://www.omdbapi.com
-- https://medium.com/@josephcardillo/how-to-add-gifs-to-your-github-readme-89c74da2ce47
-- https://www.npmjs.com/package/node-fetch
-- https://www.google.com/search?client=safari&rls=en&q=async&ie=UTF-8&oe=UTF-8
+- Coding Garden with CJ. (2018, 27 februari). Build a Web Scraper with Node.js and cheerio - IMDB Movie Search. Geraadpleegd op 19 juni 2020, van https://www.youtube.com/watch?v=U0btOGPwrIY&t=244s
+- Fabian Grohs. (2018, 5 november). Web Scraping with Puppeteer in 10 minutes - IMDB Movie Scraping NodeJs. Geraadpleegd op 19 juni 2020, van https://www.youtube.com/watch?v=4q9CNtwdawA&t=486s
+- Puppeteer | Tools for Web Developers | . (z.d.). Geraadpleegd op 19 juni 2020, van https://developers.google.com/web/tools/puppeteer
+- API for Movie Database. (z.d.). Geraadpleegd op 19 juni 2020, van http://www.omdbapi.com
+- Cardillo, J. (2018, 31 juli). How to add GIFs to your GitHub README - Joe Cardillo. Geraadpleegd op 19 juni 2020, van https://medium.com/@josephcardillo/how-to-add-gifs-to-your-github-readme-89c74da2ce47
+- Npm: node-fetch. (2019, 16 mei). Geraadpleegd op 19 juni 2020, van https://www.npmjs.com/package/node-fetch
+- Async function. (2020, 11 mei). Geraadpleegd op 19 juni 2020, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function
