@@ -23,6 +23,5 @@
 [:bomb: Deploying App](Deploy-your-app)  
 [:closed_lock_with_key: Helmet](Helmet)  
 [:arrows_counterclockwise: Database Connection](Database-Connection)  
-[🧻 Topic 4](topic-4)  
-[☣️ Topic 5](topic-5)  
-[🦠 Topic 6](topic-6)
+[🧻 Create Modularity ](Create-Modularity)  
+[☣️ MVC Model](MVC-Model)
