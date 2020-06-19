@@ -1,4 +1,4 @@
-_This style guide was made by Parvin Bungenberg de Jong._
+_This style guide was made by Parvin._
 
 For our app, we followed Parvin's style guide, because we found his design very fitting for our movie app.
 
