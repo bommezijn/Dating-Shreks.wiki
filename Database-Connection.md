@@ -52,7 +52,8 @@ const getMovie = async (url) => {
           // If there was to be an error it will console log that.
         };
 ```
-4. 
+4. Now the data comes from OMDB goodjob. If it works. it looks like this:
+![topic-min](https://user-images.githubusercontent.com/55492595/85164943-5b371900-b265-11ea-897d-3c85169c5f18.gif)
 ## Sources 
 - https://www.youtube.com/watch?v=U0btOGPwrIY&t=244s
 - https://www.youtube.com/watch?v=4q9CNtwdawA&t=486s
