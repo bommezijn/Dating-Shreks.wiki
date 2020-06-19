@@ -1,4 +1,5 @@
-(Nathan Bommezijn)
+_This topic was worked on by Nathan._
+
 The MVC model is a design pattern to design complex applications and split it into three units. Each has its responsibilities.
 
 **The Model:**
