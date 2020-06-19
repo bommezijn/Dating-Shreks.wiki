@@ -18,14 +18,14 @@ Work on the structure of your application (MVC model).
 
 ### uxtothemax
 
-[Helmet HTTP Headers](Helmet)  
+[:closed_lock_with_key: Helmet HTTP Headers](Helmet)  
 Use Helmet to set HTTP headers.
 
 ### Parvin 
 
-[Deploying App](Deploy-your-app)  
+[:bomb: Deploying App](Deploy-your-app)  
 Deploy your node app  and .env variables.
 
-[Database Connection](Database-Connection)  
+[:arrows_counterclockwise: Database Connection](Database-Connection)  
 Fetch an external API from the server and render that data in the templating engine.
 
