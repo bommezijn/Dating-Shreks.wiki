@@ -1,0 +1,2 @@
+# NPM Packages
+During our project we installed multiple npm packages and along the road we wouldn't know how we would do without them. So here comes al of our npm packages with some explanation or a story.
