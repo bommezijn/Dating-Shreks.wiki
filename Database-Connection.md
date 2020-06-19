@@ -1,3 +1,5 @@
+_This topic was worked on by Parvin._
+
 # Database Connection
 Here I will show you my progress of how I was trying to get data from the IMDB database. But end up using something way different. Want to know my process? Than you should read this:
 
