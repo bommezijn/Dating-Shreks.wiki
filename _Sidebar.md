@@ -6,9 +6,9 @@
 
 ## Features
 
-[:rocket: Creating an account](Creating-an-account):x:  
-[:clapper: Selecting a movie](Selecting-a-movie):x:  
-[:movie_camera: Overview of your movies](Overview-of-your-movies):x:  
+[:rocket: Creating an account](Creating-an-account):heavy_check_mark:  
+[:clapper: Selecting a movie](Selecting-a-movie):heavy_check_mark:  
+[:movie_camera: Overview of your movies](Overview-of-your-movies):heavy_check_mark:  
 [❤️ Matching with someone](Matching-with-someone):x:
 
 ## Code Conventions
