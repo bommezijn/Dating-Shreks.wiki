@@ -1,6 +1,6 @@
 [:bomb: Deploying App](https://github.com/dewarian/Dating-Shreks/wiki/Deploy-your-app)  
 [:closed_lock_with_key: Helmet](Helmet)  
-[✒️ Topic 3](topic-3)  
+[:arrows_counterclockwise: Database Connection](https://github.com/dewarian/Dating-Shreks/wiki/Database-Connection)  
 [🧻 Topic 4](topic-4)  
 [☣️ Topic 5](topic-5)  
 [🦠 Topic 6](topic-6)
