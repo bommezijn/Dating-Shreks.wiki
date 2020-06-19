@@ -9,7 +9,7 @@
 [:rocket: Creating an account](Creating-an-account)  
 [:clapper: Selecting a movie](Selecting-a-movie)  
 [:movie_camera: Overview of your movies](Overview-of-your-movies)  
-[❤️ : Matching with someone](Matching-with-someone)
+[❤️ Matching with someone](Matching-with-someone)
 
 ## Code Conventions
 
