@@ -10,10 +10,10 @@ The team(2) consists of:
 
 ### Nathan
 
-[Create Modularity](Create-Modularity)
+[Create Modularity](Create-Modularity)  
 Split up route logic in modules.
 
-[MVC Model](MVC-Model)
+[MVC Model](MVC-Model)  
 Work on the structure of your application (MVC model).
 
 ### uxtothemax
