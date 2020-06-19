@@ -77,10 +77,6 @@ The `Content-Security-Policy` can protect your website against malicious injecti
 
 The `Expect-CT` HTTP header tells browsers to expect Certificate Transparancy. Certificate Transparancy is a project by Google which fixes a few flaws in the SSL certificate system (the main cryptographic system for HTTPS connections). It is useful for websites where a user fills in personal data, like our dating app.
 
-#### Certificate Transparancy
-
-
-
 ### permittedCrossDomainPolicies
 
 
