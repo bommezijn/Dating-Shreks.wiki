@@ -7,7 +7,7 @@
 ## Features
 
 [:rocket: Creating an account](Creating-an-account):x:  
-[:clapper: Selecting a movie](Selecting-a-movie):x:
+[:clapper: Selecting a movie](Selecting-a-movie):x:  
 [:movie_camera: Overview of your movies](Overview-of-your-movies):x:  
 [❤️ Matching with someone](Matching-with-someone):x:
 
