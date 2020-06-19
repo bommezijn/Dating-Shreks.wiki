@@ -86,6 +86,15 @@ The `Expect-CT` HTTP header tells browsers to expect Certificate Transparancy. C
 The `Referrer-Policy` HTTP header lets you control how Browsers set the `Referer` header.
 
 
+## Used headers
+I've used these headers for our dating app:
+
+![helmet-headers-network](https://user-images.githubusercontent.com/64483507/85179953-749a8e00-b282-11ea-82fb-64e967042439.PNG)
+
+This includes the `hidePoweredBy` module, but its function is to hide this header. When the header is visible, it looks like this (last line):
+
+![helmet-headers-network-hide-powered-by](https://user-images.githubusercontent.com/64483507/85180195-14581c00-b283-11ea-85c6-9bb6d7c4fbdf.PNG)
+
 ____
 
 ### Sources
