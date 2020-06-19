@@ -6,9 +6,10 @@
 
 ## Features
 
-[:rocket: Creating an account](Creating-an-account):heavy_check_mark:  
-[:clapper: Selecting a movie](Selecting-a-movie):heavy_check_mark:  
-[:movie_camera: Overview of your movies](Overview-of-your-movies):heavy_check_mark:  
+[:rocket: Creating an account](Creating-an-account):x: (see https://github.com/StanBankras/amatch/wiki/Register-and-Login)  
+[:clapper: Selecting a movie](Selecting-a-movie):x:  
+[⚔️ Selecting an adventure](Selecting-an-adventure):heavy_check_mark:  
+[:movie_camera: Overview of your movies](Overview-of-your-movies):x:  
 [❤️ Matching with someone](Matching-with-someone):x:
 
 ## Code Conventions
