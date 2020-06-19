@@ -1,10 +1,12 @@
 # Welcome to Dating-Shreks.
 
-The team(2) consists of:
+## Team Dating-Shreks (team 2)
 
 - [Nathan Bommezijn](github.com/dewarian)
 - [uxtothemax](https://github.com/uxtothemax)
-- [Parvin Bungenberg de Jong ](https://github.com/ParvinBDJ)
+- [Parvin Bungenberg de Jong](https://github.com/ParvinBDJ)
+
+Our team name came to be because Parvin and uxtothemax both had something Shrek related in their individual features.
 
 ## Backend Topics
 
@@ -29,3 +31,9 @@ Deploy your node app  and .env variables.
 [:arrows_counterclockwise: Database Connection](Database-Connection)  
 Fetch an external API from the server and render that data in the templating engine.
 
+___
+
+## Credits
+Forked repo: Parvin Bungenberg de Jong.  
+GitHub management: Nathan Bommezijn.  
+Wiki management: uxtothemax.
