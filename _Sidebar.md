@@ -18,7 +18,7 @@
 [👨‍💻 Code standards](Code-standards):x:  
 [🔢 Database](Database):x:  
 [🧔 Templating](Templating):x:  
-[📦 NPM packages](NPM-packages):x:
+[📦 NPM packages](NPM-packages):heavy_check_mark:
 
 ## Topics
 
