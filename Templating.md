@@ -15,7 +15,24 @@ We chose handlebars because, as talked about in the previous part, it looks a lo
 
 ### How we use Handlebars
 
+We use handlebars to push live data to the static HTML. This looks like this in our code:
+```html 
+ <h1>{{ info.name }}, your choices are:</h1>
+    <h3>1: {{ info.movieChoice1 }}</h3>
+    <img class="poster" src="{{ movie.Poster }}" alt=" Movie Poster of {{ info.movieChoice1 }}">
+    <p>Year: {{ movie.Year }}</p>
+    <p>Decription: {{ movie.Plot }}</p>
+    <p>IMDB Rating: {{ movie.Ratings.0.Value }}</p>
+    <h3>2: {{ info.movieChoice2 }} </h3>
+    <img class="poster" src="{{ movie1.Poster }}" alt=" Movie Poster of {{ info.movieChoice2 }}">
+    <p>Year: {{ movie1.Year }}</p>
+    <p>Decription: {{ movie1.Plot }}</p>
+    <p>IMDB Rating: {{ movie1.Ratings.0.Value }}</p>
+ 
+```
+Above you see a part of the code of our project. The code within {{ these handlebars ;) }} is the code where you use the templating engine. The code within these handlebars is the code which comes directly from the server.js. This is a very nice way to get the javascript variables inside of the HTML 
 
 ### Sources
-- https://expressjs.com/en/guide/using-template-engines.html
-- https://handlebarsjs.com
+
+- Using template engines with Express. (z.d.). Geraadpleegd op 20 juni 2020, van https://expressjs.com/en/guide/using-template-engines.html
+- Handlebars. (z.d.). Geraadpleegd op 20 juni 2020, van https://handlebarsjs.com
