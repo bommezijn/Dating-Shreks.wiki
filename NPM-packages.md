@@ -30,7 +30,6 @@ These are all the npm packages we use in our project. These dependencies can be 
     "connect-mongodb-session": "^4.17.1",
     "express-handlebars": "^4.0.4",
     "express-session": "^1.17.1",
-    "handlebars": "^4.7.6",
     "mongodb": "^3.5.8",
     "node-fetch": "^2.6.0",
     "slug": "^3.0.1"
@@ -38,23 +37,30 @@ These are all the npm packages we use in our project. These dependencies can be 
 ```
 Let's go over these dependencies from top to bottom:
 
-**body-parser** = 
+**body-parser** = This npm package is used to request things you type in to a form. You can call it by typing 
+```js
+req.body.WHAT_YOU_WANT_TO_REQUEST
+```
+**dotenv** = This is used to load elements and variables from .env into your js file. You can call it by typing:
+```js
+process.env.THE_VARIABLE_INSIDE_.ENV
+```
 
-**dotenv** = 
+**connect-mongodb-session** = This is used to let express and sessions work together really well
 
-**connect-mongodb-session** = 
+**express-handlebars** = Handlebars which perfectly works with our express project. Handlebars is a templating tool. You can find more information about that in our wiki.
 
-**express-handlebars** = 
+**express-session** = MongoDB, express and session in perfect harmony.
 
-**express-session** = 
+**mongodb** = MongoDB is an easy way you can connect to a database and store things inside it. Also, it's free!
 
-**handlebars** = 
+**node-fetch** = This is installed because Parvin was working with fetch. This is a method that lets you get data from a different database than your own.
 
-**mongodb** = 
+**slug** = Slugifies strings, even when they contain Unicode.
 
-**node-fetch** = 
+***
 
-**slug** = 
+These are all the npm packages we use. I hope you enjoyed reading this. For mistakes or anything else: write an issue so we can fix it.
 
 ## Sources
 - https://eslint.org
