@@ -60,7 +60,12 @@ Let's go over these dependencies from top to bottom:
 - https://eslint.org
 - https://nodemon.io
 - https://prettier.io
-- 
-- 
-- 
-- 
+- https://www.npmjs.com/package/body-parser
+- https://www.npmjs.com/package/dotenv
+- https://www.google.com/search?client=safari&rls=en&q=connect-mongodb-session&ie=UTF-8&oe=UTF-8
+- https://www.npmjs.com/package/express-handlebars
+- https://www.npmjs.com/package/express-session
+- https://handlebarsjs.com
+- https://www.npmjs.com/package/mongodb
+- https://www.npmjs.com/package/node-fetch
+- https://www.npmjs.com/package/slug
