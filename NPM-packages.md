@@ -26,17 +26,36 @@ These are all the npm packages we use in our project. These dependencies can be 
 ```js
 "dependencies": {
     "body-parser": "^1.19.0",
-    "connect-mongodb-session": "^2.3.2",
     "dotenv": "^8.2.0",
-    "express": "^4.17.1",
+    "connect-mongodb-session": "^4.17.1",
     "express-handlebars": "^4.0.4",
     "express-session": "^1.17.1",
     "handlebars": "^4.7.6",
     "mongodb": "^3.5.8",
     "node-fetch": "^2.6.0",
     "slug": "^3.0.1"
-  },
+  }
 ```
+Let's go over these dependencies from top to bottom:
+
+**body-parser** = 
+
+**dotenv** = 
+
+**connect-mongodb-session** = 
+
+**express-handlebars** = 
+
+**express-session** = 
+
+**handlebars** = 
+
+**mongodb** = 
+
+**node-fetch** = 
+
+**slug** = 
+
 ## Sources
 - https://eslint.org
 - https://nodemon.io
