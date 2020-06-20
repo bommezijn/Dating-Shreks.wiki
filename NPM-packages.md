@@ -1,4 +1,47 @@
 # NPM Packages
-During our project, we installed multiple npm packages and along the road we wouldn't know how we would do without them. So here comes al of our npm packages with some explanation or a story.
+During our project, we installed multiple npm packages and along the road, we wouldn't know how we would do without them. So here comes al of our npm packages with some explanation or a story.
 
-Let's start out with the Developer Dependencies. This is where you install npm packages wich help you code in a certain way (think of a linter), 
+### Developer Dependencies
+Let's start out with the Developer Dependencies. This is where you install npm packages which help you code in a certain way (think of a [linter](https://eslint.org)), automatically restarts the server (think of [nodemon](https://nodemon.io)) & make it easier to read your code (think of [prettier](https://prettier.io)). 
+Below you'll find a list of developer dependencies (devDependencies)
+```
+"devDependencies": {
+    "eslint": "^6.8.0",
+    "eslint-config-google": "^0.14.0",
+    "eslint-plugin-import": "^2.20.2",
+    "nodemon": "^2.0.4",
+    "prettier": "2.0.5"
+  }
+```
+**eslint**(-config-google & -plugin-import) = a linter that can be used to force a certain way of coding. This is something which is very handy when you are working in big groups. look at my article about [linters(https://github.com/ParvinBDJ/Dating-App/wiki/Linter-Research)
+
+**nodemon** = this is a dependency which automatically restarts your server so you don't have to do this manually. Without this dependency, my life would be waayyyyyy worse.
+
+**prettier** = this is an opinionated code formatter that helps you write cleaner code. It doesn't really do much more than this and I think they don't want to either.
+
+***
+### All the other Dependencies
+
+These are all the npm packages we use in our project. These dependencies can be used to write certain code which otherwise wouldn't we supported. You would install these packages because you would want to do certain things within your project. Below you see all the dependencies:
+```js
+"dependencies": {
+    "body-parser": "^1.19.0",
+    "connect-mongodb-session": "^2.3.2",
+    "dotenv": "^8.2.0",
+    "express": "^4.17.1",
+    "express-handlebars": "^4.0.4",
+    "express-session": "^1.17.1",
+    "handlebars": "^4.7.6",
+    "mongodb": "^3.5.8",
+    "node-fetch": "^2.6.0",
+    "slug": "^3.0.1"
+  },
+```
+## Sources
+- https://eslint.org
+- https://nodemon.io
+- https://prettier.io
+- 
+- 
+- 
+- 
