@@ -9,8 +9,7 @@
 
 [:rocket: Creating an account & Filling in movie preferences](https://github.com/dewarian/Dating-Shreks/wiki/Creating-an-account-&-Filling-in-movie-preferences):heavy_check_mark:   
 [⚔️ Selecting an adventure](Selecting-an-adventure):heavy_check_mark:  
-[:movie_camera: Overview of your movies](Overview-of-your-movies):x:  
-[❤️ Matching with someone](Matching-with-someone):x:
+[❤️ Nathan's feature](#):x:
 
 ## Code Conventions
 
