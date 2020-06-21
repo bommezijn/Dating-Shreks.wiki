@@ -25,7 +25,7 @@ With this user, we can do a lot of things. For example, You connect sessions to 
 
 <img width="330" alt="Schermafbeelding 2020-06-21 om 14 20 29" src="https://user-images.githubusercontent.com/55492595/85224388-5f307b80-b3ca-11ea-9095-ed6167ecfbf8.png">
 
-Your name is rendered and can be put anywhere in the HTML!
+Your name (from the database) is rendered and can be put anywhere in the HTML!
 
 ### Sources
 - The most popular database for modern apps. (z.d.). Geraadpleegd op 21 juni 2020, van https://www.mongodb.com
