@@ -19,7 +19,10 @@ We used some coding standers so we we wouldn't get all confused in each other's 
 - **Require the npm packages** at the start of the js page
 - Use `(req, res)` instead of `request, response`
 
+___
 
 ### Sources
-- https://github.com/google/eslint-config-google
-- https://www.npmjs.com/package/eslint-config-google
+
+Google. (2020, January 13). google/eslint-config-google. Retrieved from https://github.com/google/eslint-config-google
+
+Google. (2019, September 2). npm: eslint-config-google. Retrieved from https://www.npmjs.com/package/eslint-config-google
