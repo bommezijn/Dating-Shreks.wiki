@@ -1,4 +1,4 @@
-_A feature by Parvin._
+_Features by Parvin._
 
 ## Creating an account & Filling in movie preferences
 
