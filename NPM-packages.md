@@ -64,7 +64,7 @@ process.env.THE_VARIABLE_INSIDE_.ENV
 
 These are all the npm packages we use. I hope you enjoyed reading this. For mistakes or anything else: write an issue so we can fix it.
 
-__
+___
 
 ### Sources
 Eslint - a linter for JS. (z.d.). Geraadpleegd op 20 juni 2020, van https://eslint.org
