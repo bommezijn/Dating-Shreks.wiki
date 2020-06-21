@@ -11,7 +11,7 @@ MongoDB is a document-oriented database program. MongoDB uses Javascript like do
 We use MongoDB to store the data of our users. This data is stored inside the cluster `user`. The data below is an example of how a user could like like:
 | _id:           | 5ed65f74af9921691cfbf832    |
 |---------------|-----------------------------|
-| name:         | "Parvin Bungenberg de Jong" |
+| name:         | "Parvin" |
 | movieChoice1: | "The Lighthouse"            |
 | movieChoice2: | "The Godfather"             |
 
