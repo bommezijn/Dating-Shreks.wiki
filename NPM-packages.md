@@ -64,7 +64,9 @@ process.env.THE_VARIABLE_INSIDE_.ENV
 
 These are all the npm packages we use. I hope you enjoyed reading this. For mistakes or anything else: write an issue so we can fix it.
 
-## Sources
+__
+
+### Sources
 Eslint - a linter for JS. (z.d.). Geraadpleegd op 20 juni 2020, van https://eslint.org
 
 Handlebars. (z.d.). Geraadpleegd op 20 juni 2020, van https://handlebarsjs.com- https://www.npmjs.com/package/mongodb
