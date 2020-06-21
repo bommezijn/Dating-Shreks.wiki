@@ -65,14 +65,24 @@ process.env.THE_VARIABLE_INSIDE_.ENV
 These are all the npm packages we use. I hope you enjoyed reading this. For mistakes or anything else: write an issue so we can fix it.
 
 ## Sources
-- Eslint - a linter for JS. (z.d.). Geraadpleegd op 20 juni 2020, van https://eslint.org
-- Nodemon. (z.d.). Geraadpleegd op 20 juni 2020, van https://nodemon.io
-- Prettier · Opinionated Code Formatter. (z.d.). Geraadpleegd op 4 juni 2020, van https://prettier.io
-- Npm: body-parse. (2018, 6 september). Geraadpleegd op 20 juni 2020, van https://www.npmjs.com/package/body-parser
-- Npm: dotenv. (2019, 16 oktober). Geraadpleegd op 20 juni 2020, van https://www.npmjs.com/package/dotenv
-- Npm: connect-mongodb-session. (2020, 10 juni). Geraadpleegd op 20 juni 2020, van https://www.npmjs.com/package/connect-mongodb-session
-- Npm: express-handlebars. (2020, 29 april). Geraadpleegd op 20 juni 2020, van https://www.npmjs.com/package/express-handlebars
-- Npm: express-session. (2020, 17 april). Geraadpleegd op 20 juni 2020, van https://www.npmjs.com/package/express-session
-- Handlebars. (z.d.). Geraadpleegd op 20 juni 2020, van https://handlebarsjs.com- https://www.npmjs.com/package/mongodb
-- Npm: node-fetch. (2019, 16 mei). Geraadpleegd op 19 juni 2020, van https://www.npmjs.com/package/node-fetch
-- Npm: slug. (2020, 30 mei). Geraadpleegd op 20 juni 2020, van https://www.npmjs.com/package/slug
+Eslint - a linter for JS. (z.d.). Geraadpleegd op 20 juni 2020, van https://eslint.org
+
+Handlebars. (z.d.). Geraadpleegd op 20 juni 2020, van https://handlebarsjs.com- https://www.npmjs.com/package/mongodb
+
+Nodemon. (z.d.). Geraadpleegd op 20 juni 2020, van https://nodemon.io
+
+Npm: body-parse. (2018, 6 september). Geraadpleegd op 20 juni 2020, van https://www.npmjs.com/package/body-parser
+
+Npm: connect-mongodb-session. (2020, 10 juni). Geraadpleegd op 20 juni 2020, van https://www.npmjs.com/package/connect-mongodb-session
+
+Npm: dotenv. (2019, 16 oktober). Geraadpleegd op 20 juni 2020, van https://www.npmjs.com/package/dotenv
+
+Npm: express-handlebars. (2020, 29 april). Geraadpleegd op 20 juni 2020, van https://www.npmjs.com/package/express-handlebars
+
+Npm: express-session. (2020, 17 april). Geraadpleegd op 20 juni 2020, van https://www.npmjs.com/package/express-session
+
+Npm: node-fetch. (2019, 16 mei). Geraadpleegd op 19 juni 2020, van https://www.npmjs.com/package/node-fetch
+
+Npm: slug. (2020, 30 mei). Geraadpleegd op 20 juni 2020, van https://www.npmjs.com/package/slug
+
+Prettier · Opinionated Code Formatter. (z.d.). Geraadpleegd op 4 juni 2020, van https://prettier.io
