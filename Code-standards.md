@@ -26,7 +26,13 @@ We used some coding standers so we we wouldn't get all confused in each other's 
 * Use of css variables when using repeating colours
 
 # JavaScript
-* Use single quotes, 
+* Use single quotes
+* Use ESLint with Google and its standards.
+```
+    "extends": [
+        "eslint:recommended", "google"
+    ],
+```
 
 ```jsx
 /**
