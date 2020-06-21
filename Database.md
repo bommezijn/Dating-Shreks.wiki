@@ -30,5 +30,6 @@ With this user, we can do a lot of things. For example, You connect sessions to 
 Your name (from the database) is rendered and can be put anywhere in the HTML!
 
 ### Sources
-- The most popular database for modern apps. (z.d.). Geraadpleegd op 21 juni 2020, van https://www.mongodb.com
-- Wikipedia-bijdragers. (2020, 29 mei). MongoDB. Geraadpleegd op 21 juni 2020, van https://nl.wikipedia.org/wiki/MongoDB
+The most popular database for modern apps. (z.d.). Geraadpleegd op 21 juni 2020, van https://www.mongodb.com
+
+Wikipedia-bijdragers. (2020, 29 mei). MongoDB. Geraadpleegd op 21 juni 2020, van https://nl.wikipedia.org/wiki/MongoDB
