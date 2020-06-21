@@ -135,4 +135,5 @@ Localhost Definition. (z.d.). Geraadpleegd op 17 juni 2020, van https://techterm
 Meade, C. (2020, 19 februari). 4 Easy Ways to Deploy Your Website or App. Geraadpleegd op 17 juni 2020, van https://www.shopify.com/partners/blog/deploy-website
 
 So You Want to Deploy Your Web App - a Goal Oriented Introduction. (2017, 13 juli). Geraadpleegd op 17 juni 2020, van https://vsupalov.com/deployment-intro/
+
 Testing and Deploying your Application. (z.d.). Geraadpleegd op 17 juni 2020, van https://cloud.google.com/appengine/docs/flexible/go/testing-and-deploying-your-app
