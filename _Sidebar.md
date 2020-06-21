@@ -15,7 +15,7 @@
 ## Code Conventions
 
 [👨‍💻 Code standards](Code-standards):x:  
-[🔢 Database](Database):x:  
+[🔢 Database](Database):heavy_check_mark:  
 [🧔 Templating](Templating):heavy_check_mark:  
 [📦 NPM packages](NPM-packages):heavy_check_mark:
 
