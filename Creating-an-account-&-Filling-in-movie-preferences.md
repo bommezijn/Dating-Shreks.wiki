@@ -13,6 +13,6 @@ When the user opens the site. He will come across the home page where he needs t
 When you create a user (by filling in your name), you can now add movie preferences to this user. You can add your movie preferences by filling out a form. This form consists of 3 movies where you should choose from. These movies get added to your account in de database. Below you see how it looks within my feature:  (left: **`MacBook`**, right: **`iPhone`**)
 
 <img width="550" alt="Schermafbeelding 2020-06-21 om 13 33 41" src="https://user-images.githubusercontent.com/55492595/85223485-e29a9e80-b3c3-11ea-8c9d-dc734d38a9ec.png">
-<img width="170" alt="Schermafbeelding 2020-06-21 om 13 33 28" src="https://user-images.githubusercontent.com/55492595/85223484-e1697180-b3c3-11ea-8397-19cc2555f3e0.png">
+<img width="167" alt="Schermafbeelding 2020-06-21 om 13 33 28" src="https://user-images.githubusercontent.com/55492595/85223484-e1697180-b3c3-11ea-8397-19cc2555f3e0.png">
 
 
