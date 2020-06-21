@@ -35,6 +35,6 @@ We use handlebars to push live data to the static HTML. This looks like this in 
 Above you see a part of the code of our project. The code within {{ these handlebars ;) }} is the code where you use the templating engine. The code within these handlebars is the code which comes directly from the server.js. This is a very nice way to get the javascript variables inside of the HTML 
 
 ### Sources
+Handlebars. (z.d.). Geraadpleegd op 20 juni 2020, van https://handlebarsjs.com
 
-- Using template engines with Express. (z.d.). Geraadpleegd op 20 juni 2020, van https://expressjs.com/en/guide/using-template-engines.html
-- Handlebars. (z.d.). Geraadpleegd op 20 juni 2020, van https://handlebarsjs.com
+Using template engines with Express. (z.d.). Geraadpleegd op 20 juni 2020, van https://expressjs.com/en/guide/using-template-engines.html
