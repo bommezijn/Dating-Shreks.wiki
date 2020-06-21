@@ -1,3 +1,5 @@
+_Written by Parvin._
+
 ### Code Standards
 
 We used some coding standers so we we wouldn't get all confused in each other's code. Our coding standars also directly connected to the linter we are using, which is the google linter. This linter sets the coding standards within Javascript for us. The most important coding standards are:
