@@ -112,15 +112,27 @@ IPADRESS_OF_YOUR_SERVER:port
 ```
 💡 note: If you are using sessions you will need to manually add the thing in your .env to the .env in the server. To do so, follow this [toturial](https://www.digitalocean.com/community/tutorials/how-to-read-and-set-environmental-and-shell-variables-on-a-linux-vps)
 
+___
+
 ### Sources
-- Cloud Application Platform | Heroku. (2020, 18 juni). Geraadpleegd op 17 juni 2020, van https://www.heroku.com
-- DigitalOcean – The developer cloud. (z.d.). Geraadpleegd op 17 juni 2020, van https://www.digitalocean.com/
-- Localhost Definition. (z.d.). Geraadpleegd op 17 juni 2020, van https://techterms.com/definition/localhost
-- Testing and Deploying your Application. (z.d.). Geraadpleegd op 17 juni 2020, van https://cloud.google.com/appengine/docs/flexible/go/testing-and-deploying-your-app
-- Github Pages. (2007 oktober). Geraadpleegd op 17 juni 2020, van https://pages.github.com
-- So You Want to Deploy Your Web App - a Goal Oriented Introduction. (2017, 13 juli). Geraadpleegd op 17 juni 2020, van https://vsupalov.com/deployment-intro/
-- Meade, C. (2020, 19 februari). 4 Easy Ways to Deploy Your Website or App. Geraadpleegd op 17 juni 2020, van https://www.shopify.com/partners/blog/deploy-website
-- DigitalOcean vs Heroku | Which is better? (2020, 15 juni). Geraadpleegd op 17 juni 2020, van https://blog.back4app.com/digitalocean-vs-heroku/
-- Juriy Bura. (2017, 15 maart). Deploying Node: DigitalOcean Setup. Geraadpleegd op 15 juni 2020, van https://www.youtube.com/watch?v=1OU5ngq-WyM&list=PLQlWzK5tU-gDyxC1JTpyC2avvJlt3hrIh&index=1
-- Juriy Bura. (2017, 15 maart). Installing Node.js, PM2 and Yarn on CentOS. Geraadpleegd op 14 juni 2020, van https://www.youtube.com/watch?v=XCgCjasqEFo&list=PLQlWzK5tU-gDyxC1JTpyC2avvJlt3hrIh&index=2
-- Juriy Bura. (2017, 15 maart). Deploying Node.js App With PM2. Geraadpleegd op 17 juni 2020, van https://www.youtube.com/watch?v=RF6Dzwwpduo&list=PLQlWzK5tU-gDyxC1JTpyC2avvJlt3hrIh&index=4
+
+Cloud Application Platform | Heroku. (2020, 18 juni). Geraadpleegd op 17 juni 2020, van https://www.heroku.com
+
+DigitalOcean – The developer cloud. (z.d.). Geraadpleegd op 17 juni 2020, van https://www.digitalocean.com/
+
+DigitalOcean vs Heroku | Which is better? (2020, 15 juni). Geraadpleegd op 17 juni 2020, van https://blog.back4app.com/digitalocean-vs-heroku/
+
+Github Pages. (2007 oktober). Geraadpleegd op 17 juni 2020, van https://pages.github.com
+
+Juriy Bura. (2017, 15 maart). Deploying Node: DigitalOcean Setup. Geraadpleegd op 15 juni 2020, van https://www.youtube.com/watch?v=1OU5ngq-WyM&list=PLQlWzK5tU-gDyxC1JTpyC2avvJlt3hrIh&index=1
+
+Juriy Bura. (2017, 15 maart). Deploying Node.js App With PM2. Geraadpleegd op 17 juni 2020, van https://www.youtube.com/watch?v=RF6Dzwwpduo&list=PLQlWzK5tU-gDyxC1JTpyC2avvJlt3hrIh&index=4
+
+Juriy Bura. (2017, 15 maart). Installing Node.js, PM2 and Yarn on CentOS. Geraadpleegd op 14 juni 2020, van https://www.youtube.com/watch?v=XCgCjasqEFo&list=PLQlWzK5tU-gDyxC1JTpyC2avvJlt3hrIh&index=2
+
+Localhost Definition. (z.d.). Geraadpleegd op 17 juni 2020, van https://techterms.com/definition/localhost
+
+Meade, C. (2020, 19 februari). 4 Easy Ways to Deploy Your Website or App. Geraadpleegd op 17 juni 2020, van https://www.shopify.com/partners/blog/deploy-website
+
+So You Want to Deploy Your Web App - a Goal Oriented Introduction. (2017, 13 juli). Geraadpleegd op 17 juni 2020, van https://vsupalov.com/deployment-intro/
+Testing and Deploying your Application. (z.d.). Geraadpleegd op 17 juni 2020, van https://cloud.google.com/appengine/docs/flexible/go/testing-and-deploying-your-app
