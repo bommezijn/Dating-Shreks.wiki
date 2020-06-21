@@ -60,7 +60,7 @@ const getMovie = async (url) => {
 
 ___
 
-## Sources 
+### Sources 
 
 API for Movie Database. (z.d.). Geraadpleegd op 19 juni 2020, van http://www.omdbapi.com
 
