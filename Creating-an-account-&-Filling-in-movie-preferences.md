@@ -1,7 +1,9 @@
 ## Creating an account & Filling in movie preferences
+_A feature by Parvin._
 
 ### Job Story
-`When I am watching a movie and am interested in the people that like the same kind of movie, I want to be able to match with the persons that love the same movies as I do, So I can chat about movies and go on dates where we already have something to talk about, movies,`
+
+`When I` am watching a movie ath home and am interested in people that like the same kind of movies as I do, `I want to` be able to match with the persons that love the same movies as I do, `so I can` chat about movies and go on dates where we already have somthing to talk about, movies.
 
 ### Creating an account
 When the user opens the site. He will come across the home page where he needs to be filling in his name to create an account. By entering in your name, you will be redirected to the second part of my feature: Filling in your movie preferences. The name will later be in connection with your movie preferences. See below for how it looks (left: **`MacBook`**, right: **`iPhone`**)
