@@ -18,7 +18,6 @@ We used some coding standers so we we wouldn't get all confused in each other's 
 - The **maximum line length of 80**
 - **Require the npm packages** at the start of the js page
 - Use `(req, res)` instead of `request, response`
-- 
 
 
 ### Sources
