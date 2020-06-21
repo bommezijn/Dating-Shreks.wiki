@@ -6,7 +6,7 @@
 ### Creating an account
 When the user opens the site. He will come across the home page where he needs to be filling in his name to create an account. By entering in your name, you will be redirected to the second part of my feature: Filling in your movie preferences. The name will later be in connection with your movie preferences. See below for how it looks (left: **`MacBook`**, right: **`iPhone`**)
 
-<img width="700" alt="Schermafbeelding 2020-06-21 om 12 56 43" src="https://user-images.githubusercontent.com/55492595/85222872-bcbecb00-b3be-11ea-940b-6f5616f1e15a.png">
+<img width="500" alt="Schermafbeelding 2020-06-21 om 12 56 43" src="https://user-images.githubusercontent.com/55492595/85222872-bcbecb00-b3be-11ea-940b-6f5616f1e15a.png">
 <img width="214" alt="Schermafbeelding 2020-06-21 om 12 58 08" src="https://user-images.githubusercontent.com/55492595/85222899-deb84d80-b3be-11ea-9e7c-bf9acf491e40.png">
 
 ### Filling in movie preferences
