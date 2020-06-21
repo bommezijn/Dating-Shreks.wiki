@@ -1,3 +1,5 @@
+_Written by Parvin._
+
 ### Database
 
 Let's talk about the database we use. Well, as you might know from reading all the other articles within this [wiki](https://github.com/dewarian/Dating-Shreks/wiki) we use MongoDB. 
