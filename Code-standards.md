@@ -7,18 +7,20 @@ We used some coding standers so we we wouldn't get all confused in each other's 
 - Use **'single quotes'**
 - Expecting a **semicolon** at the end;
 - No **unused variables** 
-- Use an explanation like this:
-```js
+- The use of [JSDoc](https://jsdoc.app/)
+
+
+```jsx
 /**
 * @title succes refresh?
 * @description description of function succesRefresh
-* @param {*} req request
-* @param {*} res response
+* @param {datatype} req description of parameter
+* @param {datatype} res description of parameter
 */
 ```
 - **Correctly type the spaces** so you have a nice overview of what code is inside what.
 - The **maximum line length of 80**
-- **Require the npm packages** at the start of the js page
+- **Require the npm packages** at the start of a file
 - Use `(req, res)` instead of `request, response`
 
 ___
