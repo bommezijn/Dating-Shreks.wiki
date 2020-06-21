@@ -1,6 +1,6 @@
-_Written by Parvin._
+_Written by Parvin collaborated with Nathan._
 
-### Code Standards
+## General information
 
 We used some coding standers so we we wouldn't get all confused in each other's code. Our coding standars also directly connected to the linter we are using, which is the google linter. This linter sets the coding standards within Javascript for us. The most important coding standards are:
 
@@ -8,7 +8,25 @@ We used some coding standers so we we wouldn't get all confused in each other's 
 - Expecting a **semicolon** at the end;
 - No **unused variables** 
 - The use of [JSDoc](https://jsdoc.app/)
+- The **maximum line length of 80**
 
+
+# HTML
+* Use of HTML5
+* The use of semantically correct HTML, using validators such as [W3C validation (vscode)](https://marketplace.visualstudio.com/items?itemName=Umoxfo.vscode-w3cvalidation) or [w3c-validation (ATOM)](https://atom.io/packages/w3c-validation).
+* Use of classes for repeatable elements.
+    * Not for styling fixes.
+* Use of `id`'s for unique elements
+* Minimal to no use of `DIV`'s
+* Don't leave trailing spaces at the end of the line.
+* elements and attributes are all lowercase
+
+# CSS
+* Avoid repetition
+* Use of css variables when using repeating colours
+
+# JavaScript
+* Use single quotes, 
 
 ```jsx
 /**
