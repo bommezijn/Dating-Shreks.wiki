@@ -1,5 +1,6 @@
-## Creating an account & Filling in movie preferences
 _A feature by Parvin._
+
+## Creating an account & Filling in movie preferences
 
 ### Job Story
 
