@@ -4,7 +4,7 @@
 [:ribbon: Style Guide](Style-Guide):heavy_check_mark:  
 [🎨 Wireframes](Wireframes):x:
 
-## Features
+## Features (individual features)
 (see https://github.com/StanBankras/amatch/wiki/Register-and-Login)  
 
 [:rocket: Creating an account & Filling in movie preferences](https://github.com/dewarian/Dating-Shreks/wiki/Creating-an-account-&-Filling-in-movie-preferences):heavy_check_mark:   
