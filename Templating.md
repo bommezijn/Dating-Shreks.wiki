@@ -11,7 +11,7 @@ Handlebars is a templating engine like any other but it's popular because the co
 
 ### Why Handlebars?
 
-We chose handlebars because, as talked about in the previous part, it looks a lot like Javascript. Nathan had been using EJS, another templating engine, so we needed to discuss which one we wanted to use. Nathan was alright with both choices, Parvin liked Handlebars and Romy didn't yet research which one she liked best. We discussed this and we got to the conclusion that Romy could do her research and she would deside for our group. After she did some research she wanted to use Handlebars. Her reason being: 'it looks easier'.
+We chose Handlebars because, as talked about in the previous part, it looks a lot like JavaScript. Nathan had been using EJS, another templating engine, so we needed to discuss which one we wanted to use. Nathan was alright with both choices, Parvin liked Handlebars and Romy didn't yet research which one she liked best. We discussed this and we got to the conclusion that Romy could do her research and she would deside for our group. After she did some research she decited to use Handlebars. Ejs's documentation is pretty scarce; it consists of one webpage with basic instructions and code examples. The documentation of Handlebars is much more extensive and the engine also gets updated more frequently. Because Parvin already used Handlebars, Nathan is our pro developer who doesn't mind using Handlebars and Romy had the least experience, the most obvious choice was Handlebars.
 
 ### How we use Handlebars
 
