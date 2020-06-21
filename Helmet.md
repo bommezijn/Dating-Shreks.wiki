@@ -158,20 +158,18 @@ This includes the `hidePoweredBy` module, but its function is to hide this heade
 ____
 
 ### Sources
+Docs - Helmet. (n.d.). Retrieved June 15, 2020, from https://helmetjs.github.io/docs/
+
+Dylan Israel. (2019, October 15). Information Security with HelmetJS with FreeCodeCamp | Dylan Israel. Retrieved June 17, 2020, from https://www.youtube.com/watch?v=rYVW4tIVII0
+
 Expressjs.com. (n.d.). Security Best Practices for Express in Production. Retrieved June 15, 2020, from https://expressjs.com/en/advanced/best-practice-security.html#use-helmet
 
-Svelte Master. (2019, October 12). Sapper - Add security with Helmet! [Video file]. In YouTube. Retrieved from https://www.youtube.com/watch?v=ghT6pMJ8aP4
+FreeCodeCamp.org. (n.d.). freeCodeCamp.org. Retrieved June 17, 2020, from https://www.freecodecamp.org/learn/information-security-and-quality-assurance/information-security-with-helmetjs
 
-Docs - Helmet. (n.d.). Retrieved June 15, 2020, from https://helmetjs.github.io/docs/
+PowerCert Animated Videos. (2018, December 13). SSL, TLS, HTTP, HTTPS Explained [Video file]. In YouTube. Retrieved from https://www.youtube.com/watch?v=hExRDVZHhig
+
+Svelte Master. (2019, October 12). Sapper - Add security with Helmet! [Video file]. In YouTube. Retrieved from https://www.youtube.com/watch?v=ghT6pMJ8aP4
 
 user2683. (2011, September 20). “Referer” or “referrer.” Retrieved June 16, 2020, from https://english.stackexchange.com/questions/42630/referer-or-referrer
 
 X-DNS-Prefetch-Control. (2019, October 16). Retrieved June 17, 2020, from https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-DNS-Prefetch-Control
-
-PowerCert Animated Videos. (2018, December 13). SSL, TLS, HTTP, HTTPS Explained [Video file]. In YouTube. Retrieved from https://www.youtube.com/watch?v=hExRDVZHhig
-
-X-DNS-Prefetch-Control. (2019b, October 16). Retrieved June 17, 2020, from https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-DNS-Prefetch-Control
-
-FreeCodeCamp.org. (n.d.). freeCodeCamp.org. Retrieved June 17, 2020, from https://www.freecodecamp.org/learn/information-security-and-quality-assurance/information-security-with-helmetjs
-
-Dylan Israel. (2019, October 15). Information Security with HelmetJS with FreeCodeCamp | Dylan Israel. Retrieved June 17, 2020, from https://www.youtube.com/watch?v=rYVW4tIVII0
