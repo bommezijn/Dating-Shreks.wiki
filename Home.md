@@ -3,7 +3,7 @@
 ## Team Dating-Shreks (team 2)
 
 - [Nathan Bommezijn](github.com/dewarian)
-- [Romy Wiedijk](https://github.com/uxtothemax)
+- [uxtothemax](https://github.com/uxtothemax)
 - [Parvin Bungenberg de Jong](https://github.com/ParvinBDJ)
 
 Our team name came to be because Parvin and uxtothemax both had something Shrek related in their individual features and we don't have a creative bone in our body.
