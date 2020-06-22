@@ -24,4 +24,18 @@ When the controller retrieves the data back from the model, it then has to inter
 
 If done correctly, the view should never interact with the model and vice versa. If there is any interaction between the two, it is done by the controller. 
 
+## How it is implemented in Dating Shreks
+```
+.
+├── Controller
+│   └── modules
+├── Model
+├── View
+│   ├── layouts
+│   └── partials
+└── public
+    ├── img
+    └── style
+```
+
 ![Visualisation of MVC model](https://user-images.githubusercontent.com/13199349/85173412-7f015b80-b273-11ea-8fea-b36031c244fd.jpg)
