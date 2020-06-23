@@ -1,3 +1,5 @@
+_This topic was worked on by Nathan._
+
 ## What is CI / CD
 
 > A method to frequently deliver apps to customers by introducing automation into the stages of app development  
