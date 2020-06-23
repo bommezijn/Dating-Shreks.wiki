@@ -84,7 +84,7 @@ deploy:
   provider: heroku
   api_key:
     secure: <YOUR_SECURE_KEY>
-`"
+```
 
 ### Trouble I came across with
 **[Issues with deploying to heroku](https://stackoverflow.com/questions/51925918/issues-with-deploying-to-heroku-via-travis-ci)**  
