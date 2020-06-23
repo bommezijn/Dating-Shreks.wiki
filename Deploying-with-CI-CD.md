@@ -14,6 +14,7 @@ CD in _CI/CD_ can as highlighted before mean two things, Continuous delivery/ de
 [Drone.io](https://drone.io/)  
 
 ## Sources
+https://www.redhat.com/en/topics/devops/what-is-ci-cd
 https://docs.travis-ci.com/user/status-images/  
 https://docs.travis-ci.com/user/deployment/heroku/  
 https://stackoverflow.com/questions/51925918/issues-with-deploying-to-heroku-via-travis-ci  
