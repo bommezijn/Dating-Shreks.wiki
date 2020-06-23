@@ -1,27 +1,27 @@
 ## Design
 
-[:books: Our Job Stories](Job-Stories):heavy_check_mark:  
-[:ribbon: Style Guide](Style-Guide):heavy_check_mark:  
-[🎨 Wireframes](Wireframes):x:
+[:books: Our Job Stories](Job-Stories)  
+[:ribbon: Style Guide](Style-Guide)  
+[🎨 Wireframes](Wireframes)
 
 ## Features
 
-[:rocket: Creating an account & Filling in movie preferences](https://github.com/dewarian/Dating-Shreks/wiki/Creating-an-account-&-Filling-in-movie-preferences):heavy_check_mark:   
-[⚔️ Selecting an adventure](Selecting-an-adventure):heavy_check_mark:  
-[❤️ Nathan's feature](../wiki/Filter-out-the-unwanted):heavy_check_mark:
+[:rocket: Creating an account & Filling in movie preferences](Creating-an-account-&-Filling-in-movie-preferences)   
+[⚔️ Selecting an adventure](Selecting-an-adventure)  
+[❤️ Nathan's feature](../wiki/Filter-out-the-unwanted)
 
 ## Code Conventions
 
-[👨‍💻 Code standards](Code-standards):heavy_check_mark:  
-[🔢 Database](Database):heavy_check_mark:  
-[🧔 Templating](Templating):heavy_check_mark:  
-[📦 NPM packages](NPM-packages):heavy_check_mark:
+[👨‍💻 Code standards](Code-standards)  
+[🔢 Database](Database)  
+[🧔 Templating](Templating)  
+[📦 NPM packages](NPM-packages)
 
 ## Topics
 
-[:bomb: Deploying App](Deploy-your-app):heavy_check_mark:  
-[:closed_lock_with_key: Helmet HTTP headers](Helmet):heavy_check_mark:  
-[:arrows_counterclockwise: External Data](External-Data):heavy_check_mark:  
-[:construction_worker: CI/CD](Deploying-with-CI-CD):heavy_check_mark:   
-[🧩 Create Modularity ](Create-Modularity):heavy_check_mark:    
-[:building_construction: MVC Model](MVC-Model):heavy_check_mark:
+[:bomb: Deploying App](Deploy-your-app)  
+[:closed_lock_with_key: Helmet HTTP headers](Helmet)  
+[:arrows_counterclockwise: External Data](External-Data)  
+[:construction_worker: CI/CD](Deploying-with-CI-CD)   
+[🧩 Create Modularity ](Create-Modularity)    
+[:building_construction: MVC Model](MVC-Model)
