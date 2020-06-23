@@ -15,16 +15,16 @@ Below you'll find a list of developer dependencies (devDependencies)
     "prettier": "2.0.5"
   }
 ```
-**eslint**(-config-google & -plugin-import) = a linter that can be used to force a certain way of coding. This is something which is very handy when you are working in big groups. look at my article about [linters(https://github.com/ParvinBDJ/Dating-App/wiki/Linter-Research)
+**eslint**(-config-google & -plugin-import) = a linter that can be used to force a certain way of coding. This is something which is very handy when you are working in big groups. You can find more information at [our linter research](https://github.com/ParvinBDJ/Dating-App/wiki/Linter-Research).
 
-**nodemon** = this is a dependency which automatically restarts your server so you don't have to do this manually. Without this dependency, my life would be waayyyyyy worse.
+**nodemon** = this is a dependency which automatically restarts your server so you don't have to do this manually. Without this dependency, our lives would be waayyyyyy worse.
 
 **prettier** = this is an opinionated code formatter that helps you write cleaner code. It doesn't really do much more than this and I think they don't want to either.
 
 ***
 ### All the other Dependencies
 
-These are all the npm packages we use in our project. These dependencies can be used to write certain code which otherwise wouldn't we supported. You would install these packages because you would want to do certain things within your project. Below you see all the dependencies:
+These are all the npm packages we use in our project. These dependencies can be used to write certain code which otherwise wouldn't be supported. You would install these packages because you would want to do certain things within your project. Below you see all the dependencies:
 ```js
 "dependencies": {
     "body-parser": "^1.19.0",
@@ -39,7 +39,7 @@ These are all the npm packages we use in our project. These dependencies can be 
 ```
 Let's go over these dependencies from top to bottom:
 
-**body-parser** = This npm package is used to request things you type in to a form. You can call it by typing 
+**body-parser** = This npm package is used to request things you type into a form. You can call it by typing:
 ```js
 req.body.WHAT_YOU_WANT_TO_REQUEST
 ```
@@ -48,9 +48,9 @@ req.body.WHAT_YOU_WANT_TO_REQUEST
 process.env.THE_VARIABLE_INSIDE_.ENV
 ```
 
-**connect-mongodb-session** = This is used to let express and sessions work together really well
+**connect-mongodb-session** = This is used to let express and sessions work together really well.
 
-**express-handlebars** = Handlebars which perfectly works with our express project. Handlebars is a templating tool. You can find more information about that in our wiki.
+**express-handlebars** = Handlebars which perfectly works with our express project. Handlebars is a templating tool. You can find more information about that [our templating research](https://github.com/ParvinBDJ/Dating-App/wiki/Templating).
 
 **express-session** = MongoDB, express and session in perfect harmony.
 
@@ -59,6 +59,8 @@ process.env.THE_VARIABLE_INSIDE_.ENV
 **node-fetch** = This is installed because Parvin was working with fetch. This is a method that lets you get data from a different database than your own.
 
 **slug** = Slugifies strings, even when they contain Unicode.
+
+**helmet** = makes the website safer against particular attacks by adding/removing certain HTTP headers.
 
 ***
 
