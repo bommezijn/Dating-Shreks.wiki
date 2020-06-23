@@ -27,8 +27,11 @@ a Model-View-Controller-model is a design pattern that helps the team design com
 
 The downside of those design patterns (Splitting logic and MVC) is that navigating will become complicated, and MVC can be negligible by separating UI applications into components, thus already achieving code reuse.
 
-
-
 ___
 
 ### Sources
+Express basic routing. (n.d.). ExpressJS. Retrieved June 23, 2020, from http://expressjs.com/en/starter/basic-routing.html
+
+Express Tutorial Part 4: Routes and controllers. (2020, May 18). MDN Web Docs. https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/routes
+
+Sears, A. (2016, March 31). Keeping API Routing Clean Using Express Routers. Scotch.Io. https://scotch.io/tutorials/keeping-api-routing-clean-using-express-routers
