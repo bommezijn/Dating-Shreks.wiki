@@ -4,10 +4,10 @@ _These features were created by Parvin._
 
 ### Job Story
 
-`When I` am watching a movie ath home and am interested in people that like the same kind of movies as I do, `I want to` be able to match with the persons that love the same movies as I do, `so I can` chat about movies and go on dates where we already have somthing to talk about, movies.
+`When I` am watching a movie at home and am interested in people that like the same kind of movies as I do, `I want to` be able to match with the people who love the same movies as I do, `so I can` chat about movies and go on dates where we already have something to talk about, movies.
 
 ### Creating an account
-When the user opens the site. He will come across the home page where he needs to be filling in his name to create an account. By entering in your name, you will be redirected to the second part of my feature: Filling in your movie preferences. The name will later be in connection with your movie preferences. See below for how it looks (left: **`MacBook`**, right: **`iPhone`**)
+When the user opens the site. They will come across the home page where they need to fill in their name to create an account. By entering in your name, you will be redirected to the second part of my feature: Filling in your movie preferences. The name will later be in connection with your movie preferences. See below for how it looks (left: **`MacBook`**, right: **`iPhone`**)
 
 <img width="550" alt="Schermafbeelding 2020-06-21 om 12 56 43" src="https://user-images.githubusercontent.com/55492595/85222872-bcbecb00-b3be-11ea-940b-6f5616f1e15a.png">
 <img width="168.5" alt="Schermafbeelding 2020-06-21 om 12 58 08" src="https://user-images.githubusercontent.com/55492595/85222899-deb84d80-b3be-11ea-9e7c-bf9acf491e40.png">
