@@ -1,5 +1,5 @@
 # Welcome to Dating-Shreks.
-
+![](https://travis-ci.org/dewarian/Dating-Shreks.svg?branch=master)
 ## Team Dating-Shreks (team 2)
 
 - [Nathan Bommezijn](github.com/dewarian)
