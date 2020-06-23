@@ -12,10 +12,11 @@ Our team name came to be because Parvin and uxtothemax both had something Shrek 
 
 ### Nathan
 
-[Create Modularity](Create-Modularity)  
-Split up route logic in modules.
-
-[MVC Model](MVC-Model)  
+[:construction_worker: CI/CD](Deploying-with-CI-CD)  
+Continuous deployment of the main branch  
+[🧩 Create Modularity ](Create-Modularity):heavy_check_mark:  
+Split up route logic in modules.  
+[:building_construction: MVC Model](MVC-Model):heavy_check_mark:  
 Work on the structure of your application (MVC model).
 
 ### uxtothemax
@@ -26,9 +27,9 @@ Use Helmet to set HTTP headers.
 ### Parvin 
 
 [:bomb: Deploying App](Deploy-your-app)  
-Deploy your node app  and .env variables.
+Deploy your node app and .env variables.
 
-[:arrows_counterclockwise: Database Connection](Database-Connection)  
+[:arrows_counterclockwise: Retrieving external data](External-Data)  
 Fetch an external API from the server and render that data in the templating engine.
 
 ___
