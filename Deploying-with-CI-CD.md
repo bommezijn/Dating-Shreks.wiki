@@ -100,7 +100,7 @@ Add a `name` parameter to the deploy:
 deploy:
   provider: Heroku
   app: <THE_APP_NAME>
-`"
+```
 And then the building is a process of sipping a cup of coffee while you see it turn green☕️. 
 
 **Extra**
