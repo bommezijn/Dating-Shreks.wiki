@@ -1,16 +1,16 @@
 _This topic was worked on by Parvin._
 
-# Database Connection
-Here I will show you my progress of how I was trying to get data from the IMDB database. But end up using something way different. Want to know my process? Than you should read this:
+# External data
+Here I will show you my progress of how I was trying to get data from the IMDB database. But end up using something way different. Want to know my process? Then you should read this:
 
 ### My process 
-First off you need to know that I really wanted to work with IMDB because I have been using their services for over 3 years and wanted to get to know that well. I was looking for some ways to try that out and found a couple of videos about scraping. So I tried it out using puppeteer. This was somewhat a challenge because it wasn't anything I had seen before but I thought, yeah whatever. But later on when I got to a error that I couldn't fix I got in contact with Nathan to help me out. He told me that puppeteer is an API that literally scrapes data from any site. So it wasn't really IMDB like I thought it was.
+First off, you need to know that I really wanted to work with IMDB because I have been using their services for over three years and wanted to get to know that well. I was looking for some ways to try that out and found a couple of videos about scraping. So I tried it out using puppeteer. This was somewhat a challenge because it wasn't anything I had seen before, but I thought, yeah, whatever. But later on, when I got to an error that I couldn't fix, I got in contact with Nathan to help me out. He told me that puppeteer is an API that literally scrapes data from any site. So it wasn't IMDB like I thought it was.
 
-After that, he told me I should try it with OMDB, an online database for movies (which works like it should). This was way easier and it felt legit. 
+After that, he told me I should try it with OMDB, an online database for movies (which works as it should). This was way easier, and it felt legit. 
 What OMDB does is: it stores data about a movie in a link. Let's say you want data about The Godfather. You will need to get the link of The Godfather to get the right information. The link will look like this:
 ```
 http://www.omdbapi.com/?t=The+Godfather&apikey=8f925772
-| This is the site.   | This is the movie| This is the APIkey which is connected to your OMDB account
+| This is the site.   | This is the movie| This is the API key which is connected to your OMDB account
 ```
 
 Going to this adress will look like this:
@@ -23,7 +23,7 @@ That means that you can now fetch the data from this link and use it anywhere yo
 ```
 cd YOUR_PROJECT
 ```
-Than within your project:
+Then within your project:
 ```
 npm install node-fetch
 ```
@@ -51,10 +51,10 @@ const getMovie = async (url) => {
           } catch (error) {
             console.log(error);
           }
-          // If there was to be an error it will console log that.
+          // If there was to be an error, it will console log that.
         };
 ```
-4. Now the data comes from OMDB goodjob. If it works. it looks like this (at the end you see the data from OMDB):
+4. Now the data comes from OMDB good job. If it works. it looks like this (at the end you see the data from OMDB):
 ![topic-min](https://user-images.githubusercontent.com/55492595/85164943-5b371900-b265-11ea-897d-3c85169c5f18.gif)
 
 
