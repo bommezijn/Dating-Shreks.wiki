@@ -2,7 +2,7 @@ _This topic was worked on by Parvin._
 
 # Deploy Your App
 Let's talk about deploying. Deploying is basically the last step in your coding process. First, you start with coding. Here there will be a lot of errors that you can test with your localhost. Your localhost is a 
-place where you can test your app to see if it will work in the 'real world'. The 'real world' is accessed through deploying your app, which means: putting it on the internet for everyone to see. In this topic, I will go through several ways you can deploy your app, which I chose & how to deploy it.
+place where you can test your app to see if it will work in the 'real world'. The 'real world' is accessed through deploying your app, which means: putting it on the internet for everyone to see. In this topic, I will go through several ways you can deploy your app, which one I chose & how to deploy it.
 
 ## Which ways can you deploy your app
 
@@ -24,7 +24,7 @@ Digital Ocean is a developer cloud where somewhere hardcore developers _(in my e
 - It has a fast server
 - It has a lot of servers
 
-###### Disadvanteges 
+###### Disadvantages 
 - Harder to use
 - Nothing = free
 
@@ -39,7 +39,7 @@ Heroku is a more easy to use cloud service. Which works with IaaS, which is basi
 - Easy & Fast
 - Works great with Github
 
-###### Disadvanteges 
+###### Disadvantages 
 - It's costs are higher
 - Add-ons
 
@@ -79,20 +79,19 @@ yum install -y nodejs
 ```console
 npm install -g pm2 http-server
 ```
-14. Now open a new window in your Terminal and go to the map where your stored your app in. Once your are there type the following command to download the files and put them in a zip:
+14. Now open a new window in your Terminal and go to the map where your stored your app in. Once your are there, type the following command to download the files and put them in a zip:
 ```console
 tar czf NAME_OF_YOUR_MAP.tar.gz ENTER_THE_FILES_NEEDED_FOR_YOUR_APP_TO_RUN
 ```
-some explanation with the code: at ENTER_THE_FILES_NEEDED_FOR_YOUR_APP_TO_RUN you will need to enter file names of the files you need: for example: index.js package.json views/
+some explanation with the code: at ENTER_THE_FILES_NEEDED_FOR_YOUR_APP_TO_RUN you will need to enter file names of the files you need. For example: index.js package.json views/
 15. Now you will need to copy this file to your server. To do so, enter the following:
 ```console
 scp NAME_OF_YOUR_MAP.tar.gz root@ IPADRESS_OF_YOUR_SERVER:~
 ```
-16. Now go back to where the server is still running and type in: 
+16. Now go back to where the server is still running and type the following, to see if your files were converted succesfully: 
 ```console
 ls
 ```
-to see if your files were converted succesfully
 17. Now we should make a map and in there extract the files using this code:
 ```console
 mkdir NEW_MAP_NAME
@@ -102,7 +101,7 @@ tar xf NAME_OF_YOUR_MAP.tar.gz -C NEW_MAP_NAME
 ```console
 cd NEW_MAP_NAME
 ```
-19. Now you can start your server!!!! Enter the following code inside the NEW_MAP_NAME where all your files are sitting:
+19. Now you can start your server!!!! Enter the following code inside the NEW_MAP_NAME where all your files are:
 ```console
 npm start
 ```
