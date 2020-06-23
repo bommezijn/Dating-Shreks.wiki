@@ -2,7 +2,8 @@
 
 Because Parvin and uxtothemax had the same feature, we used Parvin's feature as a foundation. We worked on the HTML and CSS code together.
 
-To implement Nathan's feature, he decided to convert the codebase into an MVC architecture to build on top of Parvin's codebase. When the codebase finally got converted, he has built rebuilt his feature into Parvin's code by adhering to the [eslint-config-Google](https://github.com/google/eslint-config-google) code standards and the rules we have set up for each other. What was the result? Visit the [live deployed version](https://dating-shreks.herokuapp.com/) of our concept.
+To implement Nathan's feature, he decided to convert the codebase into an MVC architecture to build on top of Parvin's codebase. When the codebase finally got converted, he has built rebuilt his feature into Parvin's code by adhering to the [eslint-config-Google](https://github.com/google/eslint-config-google) code standards and the rules we have set up for each other. What was the result?  
+Visit the [live deployed version](https://dating-shreks.herokuapp.com/) of our concept.
 
 # Concept of the look & feel of our concept
 
