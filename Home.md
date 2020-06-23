@@ -14,9 +14,9 @@ Our team name came to be because Parvin and uxtothemax both had something Shrek 
 
 [:construction_worker: CI/CD](Deploying-with-CI-CD)   
 Implement continues deployment (travis)  
-[🧩 Create Modularity ](Create-Modularity):heavy_check_mark:  
+[🧩 Create Modularity ](Create-Modularity)  
 Split up route logic in modules.  
-[:building_construction: MVC Model](MVC-Model):heavy_check_mark:  
+[:building_construction: MVC Model](MVC-Model)  
 Work on the structure of your application (MVC model).
 
 ### uxtothemax
