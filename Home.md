@@ -13,7 +13,7 @@ Our team name came to be because Parvin and uxtothemax both had something Shrek 
 ### Nathan
 
 [:construction_worker: CI/CD](Deploying-with-CI-CD)  
-Continuous deployment of the main branch  
+Implement continues deployment (travis) 
 [🧩 Create Modularity ](Create-Modularity):heavy_check_mark:  
 Split up route logic in modules.  
 [:building_construction: MVC Model](MVC-Model):heavy_check_mark:  
