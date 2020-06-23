@@ -21,7 +21,7 @@
 
 [:bomb: Deploying App](Deploy-your-app):heavy_check_mark:  
 [:closed_lock_with_key: Helmet HTTP headers](Helmet):heavy_check_mark:  
-[:arrows_counterclockwise: Database Connection](Database-Connection):heavy_check_mark:  
+[:arrows_counterclockwise: External Data](External-Data):heavy_check_mark:  
 [:construction_worker: CI/CD](Deploying-with-CI-CD):heavy_check_mark:   
 [🧩 Create Modularity ](Create-Modularity):heavy_check_mark:    
 [:building_construction: MVC Model](MVC-Model):heavy_check_mark:
