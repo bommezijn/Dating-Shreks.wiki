@@ -4,7 +4,7 @@ _Written by Parvin._
 
 Let's talk about the database we use. Well, as you might know from reading all the other articles within this [wiki](https://github.com/dewarian/Dating-Shreks/wiki), we use MongoDB. 
 
-MongoDB is a document-oriented database program. It uses Javascript like documents so it is very nice to use as you are writing js. It is used by a lot of big companies like Google, eBay, EA & Adobe. The choice wasn't very difficult as we didn't get to choose from any other database.
+MongoDB is a document-oriented database program. It uses Javascript like documents, so it is very lovely to use as you are writing js. It is used by a lot of big companies like Google, eBay, EA & Adobe. The choice wasn't very difficult as we didn't get to choose from any other database.
 
 💡 Did you know? MongoDB's name comes from the word `humongous` which means: very, very big!
 
@@ -18,13 +18,13 @@ We use MongoDB to store the data of our users. This data is stored inside the cl
 | movieChoice1: | "The Lighthouse"            |
 | movieChoice2: | "The Godfather"             |
 
-**_id:** = This _id is automatically created by MongoDB. We connected this _id to sessions and used it as its secret. Because this _id is created randomly no one can ever find out 🔒 .
+**_id:** = This _id is automatically created by MongoDB. We connected this _id to sessions and used it as its secret. Because this _id is created randomly, no one can ever find out 🔒 .
 
 **name:** = The name you give to yourself at the start. This name is stored inside the database.
 
 **movieChoice1/2:** = This is the movie choice you make. It takes the value of the radio button inside of the HTML and pushes it to the database.
 
-With this user, we can do a lot of things. For example, you connect sessions to the user and you can request a session. With this, you can find out what the user is currently on your website. With this data you can render the name of the person to the HTML and voila: 
+With this user, we can do many things. For example, you connect sessions to the user, and you can request a session. With this, you can find out what the user is currently on your website. With this data you can render the name of the person to the HTML and voila: 
 
 <img width="330" alt="Schermafbeelding 2020-06-21 om 14 20 29" src="https://user-images.githubusercontent.com/55492595/85224388-5f307b80-b3ca-11ea-9095-ed6167ecfbf8.png">
 
