@@ -2,7 +2,7 @@ _This topic was worked on by Nathan._
 ![](https://miro.medium.com/max/3006/1*U62uxIOclJe-Lyre14p_rQ.png)
 
 **TL;DR**  
-I deployed the concept app to Heroku with Travis-CI.
+I deployed the concept app to Heroku with Travis-CI and get slack messages about it.
 
 ## What is CI / CD
 
