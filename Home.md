@@ -1,12 +1,14 @@
-# Welcome to Dating-Shreks.
-![](https://travis-ci.org/dewarian/Dating-Shreks.svg?branch=master)
-## Team Dating-Shreks (team 2)
+# Welcome to Dating-Shreks ![](https://travis-ci.org/dewarian/Dating-Shreks.svg?branch=master)
 
+![image](https://user-images.githubusercontent.com/13199349/85467717-da9d5300-b5ab-11ea-8660-768d429fa57a.png)
+## Who are we
+
+We are team 2, and call ourselves the Dating-Shreks, this idea is originated from Parvin's and uxtothemax's project which coincidentally both used shrek in some sort of manner.
+
+**The team members:**
 - [Nathan Bommezijn](github.com/dewarian)
 - [uxtothemax](https://github.com/uxtothemax)
 - [Parvin Bungenberg de Jong](https://github.com/ParvinBDJ)
-
-Our team name came to be because Parvin and uxtothemax both had something Shrek related in their individual features and we don't have a creative bone in our body.
 
 ## Backend Topics
 
@@ -19,7 +21,7 @@ Split up route logic in modules.
 [:building_construction: MVC Model](MVC-Model)  
 Work on the structure of your application (MVC model).
 
-### uxtothemax
+### Uxtothemax
 
 [:closed_lock_with_key: Helmet HTTP Headers](Helmet)  
 Use Helmet to set HTTP headers.
